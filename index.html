@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Kopi Thuk Pak Sabar</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Miniver&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <nav class="navbar">
+      <a href="#home" class="logo">
+        <span class="logo-icon">☕</span>
+        <span>Kopi Thuk</span>
+      </a>
+
+      <button class="menu-btn" id="menuBtn">☰</button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home">Beranda</a></li>
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#testimoni">Testimoni</a></li>
+        <li><a href="#galeri">Galeri</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <p class="tagline">Warung Kopi Tradisional Modern</p>
+        <h1>Kopi Thuk Pak Sabar</h1>
+        <p>
+          Tempat menikmati kopi hangat, suasana sederhana, dan rasa khas yang
+          mengingatkan pada warung kopi tradisional dengan sentuhan modern.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#menu" class="btn btn-primary">Lihat Menu</a>
+          <a href="#kontak" class="btn btn-outline">Hubungi Kami</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <!-- GAMBAR HERO DI SINI -->
+        <img src="images/kopi1.jpg" alt="Kopi Thuk Pak Sabar" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Tentang -->
+  <section class="about" id="about">
+    <div class="container about-content">
+      <div class="about-image">
+        <!-- GAMBAR TENTANG DI SINI -->
+        <img src="images/warung.png" alt="Suasana Warung Kopi Thuk" />
+      </div>
+
+      <div class="about-text">
+        <p class="section-label">Tentang Kami</p>
+        <h2>Rasa Tradisional, Suasana Kekinian</h2>
+        <p>
+          Kopi Thuk Pak Sabar hadir sebagai tempat singgah untuk menikmati kopi
+          khas dengan suasana hangat dan ramah. Kami ingin menghadirkan nuansa
+          warung kopi tradisional yang sederhana, nyaman, dan tetap cocok untuk
+          anak muda, pekerja, maupun keluarga.
+        </p>
+
+        <div class="features">
+          <div>
+            <h3>06.30 - 22.00</h3>
+            <p>Jam Buka</p>
+          </div>
+          <div>
+            <h3>📍 Bojonegoro</h3>
+            <p>Lokasi</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <p class="section-label center">Menu Favorit</p>
+      <h2 class="section-title">Pilihan Terbaik Untuk Menemani Harimu</h2>
+
+      <div class="menu-grid">
+        <div class="menu-card">
+          <!-- GAMBAR MENU DI SINI -->
+          <img src="images/kopi-panas.jpg" alt="Kopi Panas" />
+          <div class="menu-card-body">
+            <h3>Kopi Thuk Panas</h3>
+            <p>Kopi panas dengan aroma kuat dan rasa khas tradisional.</p>
+            <span>Rp 8.000</span>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <!-- GAMBAR MENU DI SINI -->
+          <img src="images/kopi-dingin.jpg" alt="Es Kopi" />
+          <div class="menu-card-body">
+            <h3>Es Kopi Susu</h3>
+            <p>Perpaduan kopi, susu, dan es yang segar serta creamy.</p>
+            <span>Rp 12.000</span>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <!-- GAMBAR MENU DI SINI -->
+          <img src="images/jajanan.jpg" alt="Jajanan Tradisional" />
+          <div class="menu-card-body">
+            <h3>Jajanan Warung</h3>
+            <p>Camilan sederhana yang cocok dinikmati bersama kopi.</p>
+            <span>Rp 5.000</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimoni -->
+  <section class="testimoni" id="testimoni">
+    <div class="container">
+      <p class="section-label center">Testimoni</p>
+      <h2 class="section-title">Kata Pelanggan Kami</h2>
+
+      <div class="testimonial-box">
+        <p id="reviewText">
+          “Kopinya enak, tempatnya nyaman, dan cocok untuk kerja santai.”
+        </p>
+        <h3 id="reviewName">- Mbah Jan</h3>
+
+        <div class="slider-buttons">
+          <button onclick="prevReview()">‹</button>
+          <button onclick="nextReview()">›</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galeri -->
+  <section class="galeri" id="galeri">
+    <div class="container">
+      <p class="section-label center">Galeri</p>
+      <h2 class="section-title">Suasana Kopi Thuk</h2>
+
+      <div class="gallery-grid">
+        <!-- GAMBAR GALERI DI SINI -->
+        <img src="images/galeri1.jpg" alt="Galeri Kopi Thuk 1" />
+        <img src="images/galeri2.jpg" alt="Galeri Kopi Thuk 2" />
+        <img src="images/galeri3.jpg" alt="Galeri Kopi Thuk 3" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section class="kontak" id="kontak">
+    <div class="container contact-content">
+      <div class="contact-info">
+        <p class="section-label">Kontak</p>
+        <h2>Datang dan Nikmati Kopi Kami</h2>
+
+        <p>🕓 Buka: 06.30 WIB - 22.00 WIB</p>
+        <p>📍 Bojonegoro, Indonesia</p>
+        <p>📞 0812-3456-7890</p>
+        <p>✉️ kopi-thuk@coffee.com</p>
+      </div>
+
+      <form>
+        <input type="text" placeholder="Nama Anda" required />
+        <input type="email" placeholder="Email Anda" required />
+        <textarea placeholder="Pesan Anda"></textarea>
+        <button class="btn btn-primary" type="submit">Kirim Pesan</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Kopi Thuk Pak Sabar. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById("menuBtn");
+    const navMenu = document.getElementById("navMenu");
+
+    menuBtn.addEventListener("click", () => {
+      navMenu.classList.toggle("active");
+      menuBtn.textContent = navMenu.classList.contains("active") ? "✕" : "☰";
+    });
+
+    document.querySelectorAll(".nav-menu a").forEach(link => {
+      link.addEventListener("click", () => {
+        navMenu.classList.remove("active");
+        menuBtn.textContent = "☰";
+      });
+    });
+
+    const reviews = [
+      {
+        text: "“Kopinya enak, tempatnya nyaman, dan cocok untuk istirahat setelah bekerja.”",
+        name: "- Mbah Jan"
+      },
+      {
+        text: "“Nuansa warung tradisionalnya terasa, ditambah dengan kebersamaannya .”",
+        name: "- Anoa"
+      },
+      {
+        text: "“Tempat favorit untuk nongkrong sore sambil minum kopi dengan view yang indah.”",
+        name: "- Syihab"
+      },
+      {
+        text: "“warung ini menjadi saksi kebersamaan saya dan teman teman.”",
+        name: "- Mboteng"
+      }
+    ];
+
+    let reviewIndex = 0;
+
+    function showReview() {
+      document.getElementById("reviewText").textContent = reviews[reviewIndex].text;
+      document.getElementById("reviewName").textContent = reviews[reviewIndex].name;
+    }
+
+    function nextReview() {
+      reviewIndex = (reviewIndex + 1) % reviews.length;
+      showReview();
+    }
+
+    function prevReview() {
+      reviewIndex = (reviewIndex - 1 + reviews.length) % reviews.length;
+      showReview();
+    }
+  </script>
+</body>
+</html>
