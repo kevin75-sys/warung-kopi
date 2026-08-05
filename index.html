@@ -106,7 +106,7 @@
           <div class="menu-card-body">
             <h3>Kopi Thuk Panas</h3>
             <p>Kopi panas dengan aroma kuat dan rasa khas tradisional.</p>
-            <span>Rp 8.000</span>
+            <span>Rp 5.000</span>
           </div>
         </div>
 
@@ -116,7 +116,7 @@
           <div class="menu-card-body">
             <h3>Es Kopi Susu</h3>
             <p>Perpaduan kopi, susu, dan es yang segar serta creamy.</p>
-            <span>Rp 12.000</span>
+            <span>Rp 6.000</span>
           </div>
         </div>
 
@@ -164,6 +164,12 @@
         <img src="images/galeri1.jpg" alt="Galeri Kopi Thuk 1" />
         <img src="images/galeri2.jpg" alt="Galeri Kopi Thuk 2" />
         <img src="images/galeri3.jpg" alt="Galeri Kopi Thuk 3" />
+        <img src="images/galeri4.jpg" alt="Galeri Kopi Thuk 4" />
+        <img src="images/galeri5.jpg" alt="Galeri Kopi Thuk 5" />
+        <img src="images/galeri6.jpg" alt="Galeri Kopi Thuk 6" />
+        <img src="images/galeri7.jpg" alt="Galeri Kopi Thuk 7" />
+        <img src="images/galeri8.jpg" alt="Galeri Kopi Thuk 8" />
+        <img src="images/galeri9.jpg" alt="Galeri Kopi Thuk 9" />
       </div>
     </div>
   </section>
@@ -175,18 +181,18 @@
         <p class="section-label">Kontak</p>
         <h2>Datang dan Nikmati Kopi Kami</h2>
 
-        <p>🕓 Buka: 06.30 WIB - 22.00 WIB</p>
-        <p>📍 Bojonegoro, Indonesia</p>
-        <p>📞 0812-3456-7890</p>
+        <p>🕓 Buka: 06.15 WIB - 22.00 WIB</p>
+        <p>📍 Desa Sumbertlaseh, Kec. Dander, Kab. Bojonegoro, Indonesia</p>
+        <p>📞 0881-0369-23101</p>
         <p>✉️ kopi-thuk@coffee.com</p>
       </div>
 
-      <form>
-        <input type="text" placeholder="Nama Anda" required />
-        <input type="email" placeholder="Email Anda" required />
-        <textarea placeholder="Pesan Anda"></textarea>
-        <button class="btn btn-primary" type="submit">Kirim Pesan</button>
-      </form>
+     <form id="contactForm">
+      <input type="text" id="nama" placeholder="Nama Anda" required />
+      <input type="email" id="email" placeholder="Email Anda" required />
+      <textarea id="pesan" placeholder="Pesan Anda"></textarea>
+      <button class="btn btn-primary" type="submit">Kirim Pesan</button>
+    </form>
     </div>
   </section>
 
@@ -195,6 +201,25 @@
   </footer>
 
   <script>
+   document.getElementById("contactForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const nama = document.getElementById("nama").value;
+  const email = document.getElementById("email").value;
+  const pesan = document.getElementById("pesan").value;
+
+  const nomorWA = "62881036923101";
+
+  const text = encodeURIComponent(
+    `Halo, saya ${nama}
+Email: ${email}
+Pesan: ${pesan}`
+  );
+
+  const url = `https://wa.me/${nomorWA}?text=${text}`;
+
+  window.open(url, "_blank");
+});
     const menuBtn = document.getElementById("menuBtn");
     const navMenu = document.getElementById("navMenu");
 
@@ -216,15 +241,19 @@
         name: "- Mbah Jan"
       },
       {
-        text: "“Nuansa warung tradisionalnya terasa, ditambah dengan kebersamaannya .”",
+        text: "“Dimana lagi duduk bareng di satu meja panjang, dari berbagai kalangan hingga larut malam.”",
+        name: "- Kevin"
+      },
+      {
+        text: "“Nuansa warung tradisionalnya begitu terasa, ditambah dengan kebersamaannya .”",
         name: "- Anoa"
       },
       {
-        text: "“Tempat favorit untuk nongkrong sore sambil minum kopi dengan view yang indah.”",
+        text: "“Tempat favorit untuk nongkrong nyore sambil minum kopi dengan view yang indah.”",
         name: "- Syihab"
       },
       {
-        text: "“warung ini menjadi saksi kebersamaan saya dan teman teman.”",
+        text: "“warung yang penuh kenangan saksi kebersamaan saya dan teman teman.”",
         name: "- Mboteng"
       }
     ];
